@@ -1,3 +1,3 @@
 Welcome to the wlm-code wiki!
 
-[Language Grammar]
+[[Language Grammar]]
